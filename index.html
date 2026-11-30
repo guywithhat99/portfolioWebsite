@@ -31,7 +31,9 @@
       "@type": "Person",
       "name": "Jack Miller",
       "url": "https://guywithhat.me/",
-      "jobTitle": "Embedded Systems & Avionics Engineer",
+      "jobTitle": "Firmware Engineer",
+      "worksFor": { "@type": "Organization", "name": "Mach Industries" },
+      "email": "mailto:jami6753@colorado.edu",
       "description": "Embedded systems, avionics, and firmware.",
       "sameAs": [
         "https://github.com/guywithhat99",
@@ -104,7 +106,7 @@
         .screen {
             width: 82%;
             white-space: pre;                 /* unwrapped: fixed terminal lines */
-            font-size: clamp(14px, 3.3vw, 23px);
+            font-size: clamp(10px, 2.75vw, 20px);
             line-height: 1.5;
         }
         .line { display: block; min-height: 1.5em; }
@@ -157,10 +159,14 @@
                     <div class="line"><span class="ps1">visitor@guywithhat.me:~$</span> whoami</div>
                     <div class="line"><span class="big">Jack Miller</span></div>
                     <div class="line"><span class="ps1">visitor@guywithhat.me:~$</span> cat role.txt</div>
+                    <div class="line">firmware engineer @ mach industries</div>
                     <div class="line">embedded systems · avionics · firmware</div>
                     <div class="line"><span class="ps1">visitor@guywithhat.me:~$</span> ls links/</div>
-                    <div class="line"><span class="k">github  </span> <a class="link" href="https://github.com/guywithhat99">github.com/guywithhat99</a></div>
-                    <div class="line"><span class="k">linkedin</span> <a class="link" href="https://www.linkedin.com/in/jackmiller04">linkedin.com/in/jackmiller04</a></div>
+                    <div class="line"><span class="k">portfolio</span> <a class="link" href="/portfolio/">guywithhat.me/portfolio</a></div>
+                    <div class="line"><span class="k">resume   </span> <a class="link" href="/resume.pdf">resume.pdf</a></div>
+                    <div class="line"><span class="k">email    </span> <a class="link" href="mailto:jami6753@colorado.edu">jami6753@colorado.edu</a></div>
+                    <div class="line"><span class="k">github   </span> <a class="link" href="https://github.com/guywithhat99">github.com/guywithhat99</a></div>
+                    <div class="line"><span class="k">linkedin </span> <a class="link" href="https://www.linkedin.com/in/jackmiller04">linkedin.com/in/jackmiller04</a></div>
                 </noscript>
             </div>
         </div>
@@ -196,11 +202,15 @@
             { out: '<span class="big">Jack Miller</span>' },
             { gap: 1 },
             { cmd: "cat role.txt" },
+            { out: "firmware engineer @ mach industries" },
             { out: "embedded systems · avionics · firmware" },
             { gap: 1 },
             { cmd: "ls links/" },
-            { out: '<span class="k">github  </span> <a class="link" href="https://github.com/guywithhat99" target="_blank" rel="noopener noreferrer">github.com/guywithhat99</a>' },
-            { out: '<span class="k">linkedin</span> <a class="link" href="https://www.linkedin.com/in/jackmiller04" target="_blank" rel="noopener noreferrer">linkedin.com/in/jackmiller04</a>' },
+            { out: '<span class="k">portfolio</span> <a class="link" href="/portfolio/">guywithhat.me/portfolio</a>' },
+            { out: '<span class="k">resume   </span> <a class="link" href="/resume.pdf">resume.pdf</a>' },
+            { out: '<span class="k">email    </span> <a class="link" href="mailto:jami6753@colorado.edu">jami6753@colorado.edu</a>' },
+            { out: '<span class="k">github   </span> <a class="link" href="https://github.com/guywithhat99" target="_blank" rel="noopener noreferrer">github.com/guywithhat99</a>' },
+            { out: '<span class="k">linkedin </span> <a class="link" href="https://www.linkedin.com/in/jackmiller04" target="_blank" rel="noopener noreferrer">linkedin.com/in/jackmiller04</a>' },
             { gap: 1 },
             { prompt: true },
         ];
